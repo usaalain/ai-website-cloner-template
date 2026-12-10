@@ -1,5 +1,3 @@
-<div align="center">
-
 # AI Website Cloner Template
 
 ### Clone any website with one command
